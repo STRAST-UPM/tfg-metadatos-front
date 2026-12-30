@@ -1,13 +1,15 @@
-# archivo nuevo
+# paso 1: con la imagen oficial de node, convertimos el código de React en una web
+FROM node:22-alpine AS construccion
+WORKDIR /app
+# primero solo las dependencias: si no cambian, docker reutiliza este paso
+COPY package.json .
+RUN npm install
+COPY index.html vite.config.js ./
+COPY src src
+RUN npm run build
 
-# imagen base oficial de nginx (docker hub): un servidor web que sirve páginas
+# paso 2: la imagen final solo lleva nginx y la web ya construida
 FROM nginx:alpine
-
 # enlaza la imagen con su repositorio de github
 LABEL org.opencontainers.image.source=https://github.com/STRAST-UPM/tfg-metadatos-front
-
-# copia nuestra página a la carpeta que nginx publica
-COPY index.html /usr/share/nginx/html/index.html
-
-# nginx escucha en el puerto 80
-EXPOSE 80
+COPY --from=construccion /app/dist /usr/share/nginx/html
