@@ -17,3 +17,18 @@ button:disabled { opacity: 0.6; }
 :focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
 [role=alert] { color: #a32018; }
 pre { overflow: auto; max-height: 34rem; padding: 1rem; border-radius: 4px; background: #eef2f3; font-size: 0.8125rem; }
+
+nav { display: flex; gap: 1.5rem; margin-bottom: 1rem; }
+nav button, nav button:hover { padding: 0.5rem 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; color: #51646d; }
+nav button[aria-current] { border-color: #0b5c6b; color: #16262e; }
+small { display: block; margin-top: 0.25rem; color: #51646d; font-weight: 400; }
+table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+th, td { padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid #cdd7db; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+td:first-child { min-width: 10rem; }
+
+fieldset { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0 0 1rem; padding: 0; border: 0; }
+legend { font-weight: 600; }
+fieldset label { margin: 0.25rem 0 0; font-weight: 400; }
+fieldset input { display: inline; width: auto; margin: 0; }
+textarea, select { display: block; width: 100%; margin-top: 0.25rem; padding: 0.5rem; border: 1px solid #83949c; border-radius: 4px; background: #fff; font: inherit; font-weight: 400; }
+li { overflow-wrap: anywhere; }
