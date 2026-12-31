@@ -10,7 +10,9 @@ Está hecha con React, que permite construir la página por piezas.
 | Archivo | Para qué sirve |
 |---|---|
 | `src/App.jsx` | La página completa y sus tres pestañas |
-| `src/Codigo.jsx` | Pestaña "Código": el formulario y el resultado |
+| `src/Codigo.jsx` | Pestaña "Código": une el formulario y el resultado |
+| `src/Formulario.jsx` | Donde se sube el archivo o se pega el texto |
+| `src/Resultado.jsx` | Los metadatos, el formato y el botón de descargar | 
 | `src/Validacion.jsx` | El recuadro que dice si se siguen las normas de DCAT-AP |
 | `src/Bombilla.jsx` | La bombilla que indica si el back está encendido |
 | `src/api.js` | Las llamadas al back |

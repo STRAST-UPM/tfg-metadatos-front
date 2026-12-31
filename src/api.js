@@ -18,8 +18,9 @@ export async function generarMetadatos(datos) {
     throw new Error("El back no responde.");
   }
   const cuerpo = await respuesta.json().catch(() => ({}));
-  if (!respuesta.ok) {
-    throw new Error(typeof cuerpo.detail === "string" ? cuerpo.detail : "No se han podido generar los metadatos.");
+  // si algo ha ido mal, o la respuesta llega vacía, mostramos un aviso
+  if (!respuesta.ok || !cuerpo?.formatos) {
+    throw new Error(typeof cuerpo?.detail === "string" ? cuerpo.detail : "No se han podido generar los metadatos.");
   }
   return cuerpo;
 }

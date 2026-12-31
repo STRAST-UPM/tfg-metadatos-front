@@ -32,3 +32,5 @@ fieldset label { margin: 0.25rem 0 0; font-weight: 400; }
 fieldset input { display: inline; width: auto; margin: 0; }
 textarea, select { display: block; width: 100%; margin-top: 0.25rem; padding: 0.5rem; border: 1px solid #83949c; border-radius: 4px; background: #fff; font: inherit; font-weight: 400; }
 li { overflow-wrap: anywhere; }
+
+.quitar, .quitar:hover { display: block; margin: -0.5rem 0 1rem; padding: 0; background: none; color: #a32018; font-weight: 400; text-decoration: underline; }
